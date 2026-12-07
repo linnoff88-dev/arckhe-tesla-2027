@@ -1,0 +1,17 @@
+{"veredito": "aprovado", "nota": 8,
+ "defeitos": [
+  "Frente 3 (PT/EN/ES) — a frase \"Robô sem cérebro é manequim.\" está entre aspas e em destaque, logo abaixo de frases que são do Musk. Parece fala dele, mas não está no FATOS.md. Quem lê pode achar que ele disse isso.",
+  "Resumo do topo — \"a maior fábrica de chips do mundo\" não é o que está no FATOS.md (#26). Ele disse que o Terafab seria \"o maior prédio da Terra\", e é assim que a Frente 3 conta. O topo exagera o que foi dito.",
+  "Resumo do topo — \"carro que dirige sozinho na Europa e na China\": o que foi prometido é só a aprovação do FSD ainda em dezembro (#16), e a própria página diz que ele continua supervisionado. No topo, parece carro sem motorista na Europa.",
+  "Tabela Real × promessa, linha Energia — \"Megapack\" aparece como coisa real, mas não está no FATOS.md e não é explicado. Para mim, é uma palavra solta.",
+  "Frente 2 — \"a mão do robô, que não se cura como a nossa, é um dos problemas mais duros\" e, na tabela, \"o resto do país\" para o Cybercab não estão no FATOS.md (#6 e #25). Isso foge da regra de usar só o que está nos fatos do evento."
+ ],
+ "sugestoes": [
+  "Topo — eu tenho uma transportadora, e o topo fala de \"seu trabalho\" sem citar caminhão nem entrega. Uma linha no resumo com o caminhão Semi em produção e o táxi sem motorista já rodando no Texas me faria parar na hora. Hoje isso só aparece no cartão \"Você tem um negócio\", mais abaixo.",
+  "Cartão \"Você tem um negócio\" — ele promete falar de custo, entrega e mão de obra, mas a página não volta a isso. Um parágrafo curto sobre frete, motorista e caminhão (o Semi, o Cybercab, e que o FSD ainda é supervisionado) cumpriria a promessa.",
+  "Seção Vídeos — dizer que os vídeos \"estão sendo montados\" deixa um bloco vazio. Melhor esconder a seção até os vídeos saírem.",
+  "Linha do tempo — \"~Dez/2027 · Robô\" e \"4º tri 2027 · Robô\" quase se repetem. Juntar os dois num marco só, ou explicar a diferença em uma linha (amigos do Musk primeiro, escala depois).",
+  "Números — \"10 mi\" e \"18 bi+\" poderiam vir com \"segundo o Musk\" ou \"slide da Tesla\" no próprio cartão, como já acontece com o \"7×\". A frase \"números não auditados\" está só no rodapé da seção.",
+  "Celular (390 px) — o topo cabe e nada vaza para o lado. A imagem grande do carro logo depois dos botões empurra o \"Em uma frase\" para baixo. No celular, daria para tirar essa imagem ou deixá-la menor.",
+  "Fecho — a pergunta é boa, mas fala de robô em casa. Para quem tem negócio, poderia ter uma segunda: \"qual tarefa da sua empresa você entregaria primeiro?\""
+ ]}
