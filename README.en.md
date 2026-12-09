@@ -4,6 +4,13 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
+🎬 Project videos
+
+- The timeline of Tesla’s promises · [Watch the Short](https://www.youtube.com/shorts/wBgGGL4U2mE)
+- Terafab and Tesla’s chips · [Watch the Short](https://www.youtube.com/shorts/W3Tob8Eef6Y)
+- Driverless cars: what’s already a reality? · [Watch the Short](https://www.youtube.com/shorts/EBUrjR-Nmiw)
+- The promise of sleeping in the car · [Watch the Short](https://www.youtube.com/shorts/M8XsY96G_gM)
+
 ## What it is
 
 A free INEMA page that sums up, in plain language, the plan Elon Musk presented for Tesla through the end of 2027, at the 2026 annual shareholder meeting (video from 12/04/2026). There are three fronts: the car that drives itself, the Optimus robot, and the solar-powered chip factory. The page separates what is already real from what is still a promise and helps you think about what it changes in your work. Nothing to install: just read.

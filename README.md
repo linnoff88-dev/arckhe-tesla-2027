@@ -4,6 +4,13 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
+🎬 Vídeos do projeto
+
+- O calendário das promessas da Tesla · [Assistir ao Short](https://www.youtube.com/shorts/wBgGGL4U2mE)
+- Terafab e os chips da Tesla · [Assistir ao Short](https://www.youtube.com/shorts/W3Tob8Eef6Y)
+- Carro sem motorista: o que já é real? · [Assistir ao Short](https://www.youtube.com/shorts/EBUrjR-Nmiw)
+- A promessa de dormir no carro · [Assistir ao Short](https://www.youtube.com/shorts/M8XsY96G_gM)
+
 ## O que é
 
 Uma página grátis do INEMA que resume, em linguagem simples, o plano que Elon Musk apresentou para a Tesla até o fim de 2027, na assembleia anual de acionistas de 2026 (vídeo de 04/12/2026). São três frentes: o carro que dirige sozinho, o robô Optimus e a fábrica de chips com energia solar. A página separa o que já é real do que ainda é promessa e ajuda você a pensar no que isso muda no seu trabalho. Não precisa instalar nada: é só ler.
