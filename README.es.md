@@ -4,7 +4,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-🎬 Videos del proyecto
+🎬 Videos del proyecto (en portugués)
 
 - El calendario de las promesas de Tesla · [Ver el Short](https://www.youtube.com/shorts/wBgGGL4U2mE)
 - Terafab y los chips de Tesla · [Ver el Short](https://www.youtube.com/shorts/W3Tob8Eef6Y)
