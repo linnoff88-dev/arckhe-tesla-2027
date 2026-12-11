@@ -28,7 +28,7 @@ banners() {
 }
 
 capa() {
-  node ~/.claude/skills/capa-inema/assets/gerar-capa.cjs --repo $R --title "O plano da Tesla para 2027" --cat "Visão de futuro" \
+  node ~/.claude/skills/capa-arckhe/assets/gerar-capa.cjs --repo $R --title "O plano da Tesla para 2027" --cat "Visão de futuro" \
     --save-raw $R/guia/assets/hero.png --gerador auto > $L/capa.log 2>&1
   echo capa-fim
 }

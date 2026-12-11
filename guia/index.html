@@ -4,13 +4,14 @@
 -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tesla 2027 — o plano do Musk: robô, carro e chip. O que muda para você</title>
-<meta name="description" content="Visão grátis do INEMA: o plano que Elon Musk apresentou para a Tesla até 2027 (carro que dirige sozinho, robô Optimus, fábrica de chips), o que já é real, o que é promessa e o que muda para você.">
+<meta name="description" content="Visão grátis do ARCKHÉ AI: o plano que Elon Musk apresentou para a Tesla até 2027 (carro que dirige sozinho, robô Optimus, fábrica de chips), o que já é real, o que é promessa e o que muda para você.">
 <meta property="og:title" content="Tesla 2027 — a visão">
-<meta property="og:description" content="O Musk mostrou o plano. Robô, carro e chip. Veja o que muda para você. Grátis no inema.club, direto na internet.">
-<meta property="og:image" content="https://inematds.github.io/tesla-2027/guia/assets/banner.jpg">
+<meta property="og:description" content="O Musk mostrou o plano. Robô, carro e chip. Veja o que muda para você. Grátis no arckhe, direto na internet.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-tesla-2027/guia/assets/banner.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -18,19 +19,19 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;      /* amarelo como preenchimento + letra sobre ele */
-    --amb-t:#FACC15;                      /* amarelo como letra: só no escuro */
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1;
+    --fill:#6C67BD; --tinta:#0a0a14;      /* amarelo como preenchimento + letra sobre ele */
+    --amb-t:#6C67BD;                      /* amarelo como letra: só no escuro */
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309;
+    --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   *{box-sizing:border-box}
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -52,7 +53,7 @@
   .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .lang{display:inline-flex;gap:2px}
   .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
   .lang a.on{color:var(--txt);background:var(--bg2)}
@@ -61,11 +62,11 @@
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
   .hero h1{letter-spacing:-.03em}
   .nome{display:inline-block;font:800 .9375rem/1.2 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px}
-  body.light .nome{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .25em}
+  body.light .nome{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .25em}
   .manchete{display:block;font-size:clamp(2.3rem,5.2vw,3.6rem);font-weight:800;line-height:1.04}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.09rem,1.5vw,1.22rem);line-height:1.55;margin-top:18px;max-width:33em}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -158,7 +159,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -195,7 +196,7 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .vigia{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{font-size:clamp(1.7rem,3.6vw,2.5rem)}
   .banner{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
   .banner img,.largo img,.pub img{display:block;width:100%;height:auto}
@@ -277,12 +278,12 @@
   .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
   .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
   .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
-  body.light .ping{fill:#854d0e}
-  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  body.light .ping{fill:#6C67BD}
+  .tok{fill:var(--amb)} body.light .tok{fill:#6C67BD}
   .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
   .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}  /* v2.2: duas imagens à direita no topo (banner ao lado do título, hero ao lado do botão) */
-  :root{--amb:#FACC15;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
-  body.light{--amb:#a16207;--bad:#A83426;--nd:#ffffff;--ndon:#FEF9C3}
+  :root{--amb:#6C67BD;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
+  body.light{--amb:#6C67BD;--bad:#A83426;--nd:#ffffff;--ndon:#6C67BD}
   .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:center}
   .h-top{grid-area:top}.h-bot{grid-area:bot}
   .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
@@ -355,9 +356,7 @@
 
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-tesla-2027" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Seções">
     <a href="#linha">Linha do tempo</a><a href="#frentes">3 frentes</a><a href="#real">Real × promessa</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a>
@@ -575,13 +574,13 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
     </div>
-<pre id="pedidoTxt">Leia a página https://inematds.github.io/tesla-2027/guia/ (o plano da Tesla para 2027 que Elon Musk apresentou em dezembro de 2026: carro que dirige sozinho, robô Optimus, fábrica de chips). Depois me pergunte qual é o meu trabalho e a minha rotina. Me diga, em linguagem simples: 1) quais tarefas do meu trabalho podem ser feitas por carro autônomo, robô ou IA até o fim de 2027, separando o que já é real do que ainda é promessa; 2) o que continua precisando de mim; 3) três coisas práticas que eu posso aprender nos próximos 30 dias para trabalhar junto com essas máquinas, com um primeiro passo para cada uma. Não exagere nem me assuste: trate cada data como meta, não como certeza.</pre>
+<pre id="pedidoTxt">Leia a página https://linnoff88-dev.github.io/arckhe-tesla-2027/guia/ (o plano da Tesla para 2027 que Elon Musk apresentou em dezembro de 2026: carro que dirige sozinho, robô Optimus, fábrica de chips). Depois me pergunte qual é o meu trabalho e a minha rotina. Me diga, em linguagem simples: 1) quais tarefas do meu trabalho podem ser feitas por carro autônomo, robô ou IA até o fim de 2027, separando o que já é real do que ainda é promessa; 2) o que continua precisando de mim; 3) três coisas práticas que eu posso aprender nos próximos 30 dias para trabalhar junto com essas máquinas, com um primeiro passo para cada uma. Não exagere nem me assuste: trate cada data como meta, não como certeza.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
     <div class="bloco"><h3>Quer só entender?</h3><p class="mut">A linha do tempo e a tabela Real × promessa acima são o resumo inteiro. Não há nada para instalar.</p></div>
-    <div class="bloco"><h3>Onde está o material?</h3><p class="mut">Os fatos, cada um com o minuto da palestra, estão no <a href="https://github.com/inematds/tesla-2027" target="_blank" rel="noopener">repositório github.com/inematds/tesla-2027</a>.</p></div>
-    <div class="bloco"><h3>É técnico?</h3><p class="mut">Não. É uma visão de futuro. Como a página foi feita e de onde vem cada número está no <a href="https://github.com/inematds/tesla-2027#readme" target="_blank" rel="noopener">README</a>.</p></div>
+    <div class="bloco"><h3>Onde está o material?</h3><p class="mut">Os fatos, cada um com o minuto da palestra, estão no <a href="https://github.com/linnoff88-dev/arckhe-tesla-2027" target="_blank" rel="noopener">repositório github.com/linnoff88-dev/arckhe-tesla-2027</a>.</p></div>
+    <div class="bloco"><h3>É técnico?</h3><p class="mut">Não. É uma visão de futuro. Como a página foi feita e de onde vem cada número está no <a href="https://github.com/linnoff88-dev/arckhe-tesla-2027#readme" target="_blank" rel="noopener">README</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -620,14 +619,14 @@
     <details><summary>O carro já dirige sozinho no Brasil?</summary><p>O evento citou 19 países e a espera da aprovação na Europa e na China; o Brasil não foi citado.</p></details>
     <details><summary>O que é o Cybercab?</summary><p>Um táxi elétrico da Tesla sem volante e sem pedal. Já roda em cidades do Texas; o Musk disse que, com o mesmo esforço de fábrica, sai cerca de 5 vezes mais Cybercabs do que Cybertrucks.</p></details>
     <details><summary>A Tesla vai parar de fazer carros comuns?</summary><p>O Musk anunciou o fim do Model S e do Model X. A linha do Cybertruck segue "por um tempo". O foco passa a ser transporte autônomo e robôs.</p></details>
-    <details><summary>Esta página é da Tesla?</summary><p>Não. É um resumo independente e gratuito do INEMA, feito a partir da palestra pública.</p></details>
+    <details><summary>Esta página é da Tesla?</summary><p>Não. É um resumo independente e gratuito do ARCKHÉ AI, feito a partir da palestra pública.</p></details>
   </div>
 </div></div></section>
 
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
   <h2>E você: se um robô chegasse na sua casa em um ano, qual tarefa ele faria primeiro?</h2>
-  <p>Venha contar e acompanhar o futuro com a gente, grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
+  <p>Venha contar e acompanhar o futuro com a gente, grátis no <a href="https://linnoff88-dev.github.io/arckhe-tesla-2027" target="_blank" rel="noopener">arckhe</a>, direto na internet.</p>
   <div class="cta"><a class="btn" href="#comecar">Ir para o pedido</a></div>
 </div></section>
 
@@ -635,9 +634,9 @@
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Tesla 2027 — a visão · INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/tesla-2027" target="_blank" rel="noopener">GitHub</a>
+    <span>Tesla 2027 — a visão · ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-tesla-2027" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-tesla-2027" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

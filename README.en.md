@@ -1,6 +1,6 @@
 # Tesla 2027 — the vision
 
-[![Tesla 2027 — Musk's plan: robot, car and chip](guia/assets/banner-en.jpg)](https://inematds.github.io/tesla-2027/guia/en/)
+[![Tesla 2027 — Musk's plan: robot, car and chip](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-tesla-2027/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -13,19 +13,19 @@
 
 ## What it is
 
-A free INEMA page that sums up, in plain language, the plan Elon Musk presented for Tesla through the end of 2027, at the 2026 annual shareholder meeting (video from 12/04/2026). There are three fronts: the car that drives itself, the Optimus robot, and the solar-powered chip factory. The page separates what is already real from what is still a promise and helps you think about what it changes in your work. Nothing to install: just read.
+A free ARCKHÉ AI page that sums up, in plain language, the plan Elon Musk presented for Tesla through the end of 2027, at the 2026 annual shareholder meeting (video from 12/04/2026). There are three fronts: the car that drives itself, the Optimus robot, and the solar-powered chip factory. The page separates what is already real from what is still a promise and helps you think about what it changes in your work. Nothing to install: just read.
 
 ## 📖 Guide
 
-Full page (timeline, real × promise, questions, prompt for your AI): **https://inematds.github.io/tesla-2027/guia/en/**
+Full page (timeline, real × promise, questions, prompt for your AI): **https://linnoff88-dev.github.io/arckhe-tesla-2027/guia/en/**
 
 ## Bring it into your life
 
 Paste this into the AI you already use (ChatGPT, Claude, Gemini):
 
-> Read the page https://inematds.github.io/tesla-2027/guia/en/ (Tesla's plan for 2027 that Elon Musk presented in December 2026: a car that drives itself, the Optimus robot, a chip factory). Then ask me what my job and my routine are. Tell me, in plain language: 1) which tasks in my job could be done by an autonomous car, a robot or AI by the end of 2027, separating what is already real from what is still a promise; 2) what still needs me; 3) three practical things I can learn in the next 30 days to work alongside these machines, with a first step for each one. Don't exaggerate or scare me: treat every date as a goal, not a certainty. Answer in English.
+> Read the page https://linnoff88-dev.github.io/arckhe-tesla-2027/guia/en/ (Tesla's plan for 2027 that Elon Musk presented in December 2026: a car that drives itself, the Optimus robot, a chip factory). Then ask me what my job and my routine are. Tell me, in plain language: 1) which tasks in my job could be done by an autonomous car, a robot or AI by the end of 2027, separating what is already real from what is still a promise; 2) what still needs me; 3) three practical things I can learn in the next 30 days to work alongside these machines, with a first step for each one. Don't exaggerate or scare me: treat every date as a goal, not a certainty. Answer in English.
 
-## Three INEMA views
+## Three ARCKHÉ AI views
 
 - **Roadmap (this page):** what to understand about the plan and in what order (timeline).
 - **Playbook:** not applicable. There is no system to build: it's a vision of the future.
@@ -43,7 +43,7 @@ There is no installation. It's a static page, with no build:
 
 - `guia/index.html` (PT), `guia/en/index.html`, `guia/es/index.html`: HTML, CSS and JS in the file itself.
 - `guia/assets/`: images (banners per language, top photo, profiles and event frames).
-- `capa/capa.png`: cover for the INEMA portal catalog.
+- `capa/capa.png`: cover for the ARCKHÉ AI portal catalog.
 - `.github/workflows/pages.yml`: publishes to GitHub Pages via Actions on every push to `main`.
 
 To view locally: open `guia/index.html` in your browser.
@@ -56,7 +56,7 @@ To view locally: open `guia/index.html` in your browser.
 | 2 | Check every number against the speech and the slides | `FATOS.md` (written by hand from the transcript) | 🧠 |
 | 3 | Generate cover, banners and profiles | `bash gera/imagens.sh` (Codex image_gen via subscription) | ⚙️ |
 | 4 | Write the PT page | `guia/index.html` (guide v2 standard) | 🤖 |
-| 5 | Translate into EN and ES | `inema-traduz` (central translator) | ⚙️ |
+| 5 | Translate into EN and ES | `arckhe-traduz` (central translator) | ⚙️ |
 | 6 | Check and review | `python3 ~/projetos/wifi/scripts/pronto-para-revisar.py .` + independent reviewer | 🤖 |
 | 7 | Publish | `git push` (Pages publishes via Actions) | ⚙️ |
 | 8 | Portal card | `atualiza-portal` skill | 🤖 |
@@ -64,4 +64,4 @@ To view locally: open `guia/index.html` in your browser.
 
 ---
 
-Free at [inema.club](https://inema.club), straight on the web.
+Free at [arckhe](https://linnoff88-dev.github.io/arckhe-tesla-2027), straight on the web.
